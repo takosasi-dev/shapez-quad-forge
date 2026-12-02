@@ -1,5 +1,7 @@
 # shapez.io (QuadForge)
 
+![QuadForge。4 つの象限でできた 2 層の図形がベルトで運ばれている / QuadForge: a two-layer, four-quadrant shape riding a conveyor belt](docs/hero.png)
+
 [日本語](#日本語) | [English](#english)
 
 <p align="center">

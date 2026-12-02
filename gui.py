@@ -833,6 +833,13 @@ class QuadForgeApp:
 
 def main(mod_messages: Optional[List[str]] = None) -> None:
     root = tk.Tk()
+    try:  # 窓のアイコン(exe では同梱の assets/icon.png)。読めなくても起動は止めない
+        import os, sys
+        base = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
+        root._icon = tk.PhotoImage(file=os.path.join(base, "assets", "icon.png"))
+        root.iconphoto(True, root._icon)
+    except Exception:
+        pass
     QuadForgeApp(root, mod_messages=mod_messages)
     root.mainloop()
 
